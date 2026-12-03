@@ -92,6 +92,7 @@ python -m pytest -m "not integration"
 ## Documentation
 
 - [architecture.md](docs/architecture.md): backend layers, database, migrations, and tests
+- [domain-model.md](docs/domain-model.md): class diagram of trips, experiences, and expenses
 - [authentication.md](docs/authentication.md): login, refresh, logout, frontend integration, rate limits, and deployment
 - [logging.md](docs/logging.md): log format and configuration
 - [config.md](docs/config.md): Windows setup and agent commands
